@@ -40,3 +40,50 @@
 .read-the-docs {
   color: #888;
 }
+/* Sketchfab iframe styling */
+iframe {
+  border: none;
+}
+
+/* Loading animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Fullscreen styling */
+:-webkit-full-screen .monument-viewer-container {
+  width: 100vw;
+  height: 100vh;
+  max-width: 100%;
+  border-radius: 0;
+}
+
+:-moz-full-screen .monument-viewer-container {
+  width: 100vw;
+  height: 100vh;
+  max-width: 100%;
+  border-radius: 0;
+}
+
+:-ms-fullscreen .monument-viewer-container {
+  width: 100vw;
+  height: 100vh;
+  max-width: 100%;
+  border-radius: 0;
+}
+
+:fullscreen .monument-viewer-container {
+  width: 100vw;
+  height: 100vh;
+  max-width: 100%;
+  border-radius: 0;
+}
